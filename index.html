@@ -1,75 +1,27 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Abu Omayed</title>
 
-    <!-- Tailwind CSS (Loaded via CDN for easy single-file maintenance) -->
     <script src="https://cdn.tailwindcss.com"></script>
-
-    <!-- Google Fonts: Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-    <!-- FontAwesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'system-ui', 'sans-serif'],
-                    }
-                }
-            }
-        }
-    </script>
-
     <style>
-        /* Minimal Print Stylesheet for clean PDF export */
-        @media print {
-            .no-print {
-                display: none !important;
-            }
-            body {
-                background-color: #ffffff !important;
-                color: #000000 !important;
-                padding: 0 !important;
-            }
-            main {
-                max-width: 100% !important;
-                margin: 0 !important;
-                box-shadow: none !important;
-                border: none !important;
-                padding: 0 !important;
-            }
-            a {
-                color: #1e3a8a !important;
-                text-decoration: none !important;
-            }
-            section {
-                break-inside: avoid;
-            }
-        }
+        body { font-family: 'Inter', system-ui, sans-serif; }
     </style>
 </head>
-<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-blue-100 selection:text-blue-900">
+<body class="bg-slate-50 text-slate-800 antialiased">
 
-   
-
-   
-    
     <main class="max-w-4xl mx-auto my-6 sm:my-10 bg-white border border-slate-200 rounded-xl shadow-sm p-6 sm:p-10 space-y-9">
 
-        
-        
         <header class="border-b border-slate-200 pb-8">
             <div class="flex flex-col sm:flex-row items-center sm:items-start gap-6">
                 
-                <!-- Profile Photo with Clean Initials Fallback -->
                 <div class="shrink-0 w-28 h-28 sm:w-32 sm:h-32 rounded-full overflow-hidden border-2 border-slate-200 bg-slate-100 flex items-center justify-center shadow-sm">
                     <img 
                         src="omayed.jpeg" 
@@ -82,7 +34,6 @@
                     </div>
                 </div>
 
-                <!-- Name, Role & Social/Academic Links -->
                 <div class="flex-1 text-center sm:text-left">
                     <h1 class="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">
                         Abu Omayed
@@ -94,7 +45,6 @@
                         Natural Language Processing &amp; Explainable AI
                     </p>
 
-                    <!-- 8 Academic & Contact Links Grid -->
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2 mt-5 text-xs sm:text-sm text-slate-600">
                         <a href="mailto:abuomayed@gmail.com" class="inline-flex items-center justify-center sm:justify-start gap-2 hover:text-blue-700 transition">
                             <i class="fa-regular fa-envelope w-4 text-center text-slate-400"></i>
@@ -134,9 +84,7 @@
             </div>
         </header>
 
-        
-        
-        <section id="about" class="scroll-mt-20">
+        <section id="about">
             <h2 class="text-base font-bold uppercase tracking-wider text-slate-900 border-b border-slate-200 pb-2 mb-3">
                 About
             </h2>
@@ -145,9 +93,7 @@
             </p>
         </section>
 
-        
-        
-        <section id="publications" class="scroll-mt-20">
+        <section id="publications">
             <h2 class="text-base font-bold uppercase tracking-wider text-slate-900 border-b border-slate-200 pb-2 mb-4">
                 Publications
             </h2>
@@ -156,14 +102,12 @@
                     A. Omayed, M. A. Iqbal and M. M. Bhuiyan, "A Multifaceted Approach to Bangla Speech Emotion Recognition Using Hybrid Feature Fusion and Dimensionality Reduction," <em>2025 28th International Conference on Computer and Information Technology (ICCIT)</em>, Cox's Bazar, Bangladesh, 2025, pp. 4753-4758, doi: 10.1109/ICCIT68739.2025.11491393
                 </li>
                 <li class="pl-1">
-                   A. Omayed, M. A. Iqbal and M. Alamgir Islam, "A Comparative Analysis of Hybrid Deep Learning Architectures for Detecting Schizophrenia from EEG Signals," <em>2025 IEEE 2nd International Conference on Computing, Applications and Systems (COMPAS)</em>, Kushtia, Bangladesh, 2025, pp. 1-6, doi: 10.1109/COMPAS67506.2025.11381878
+                    A. Omayed, M. A. Iqbal and M. Alamgir Islam, "A Comparative Analysis of Hybrid Deep Learning Architectures for Detecting Schizophrenia from EEG Signals," <em>2025 IEEE 2nd International Conference on Computing, Applications and Systems (COMPAS)</em>, Kushtia, Bangladesh, 2025, pp. 1-6, doi: 10.1109/COMPAS67506.2025.11381878
                 </li>
             </ol>
         </section>
 
-       
-        
-        <section id="preprints" class="scroll-mt-20">
+        <section id="preprints">
             <h2 class="text-base font-bold uppercase tracking-wider text-slate-900 border-b border-slate-200 pb-2 mb-4">
                 Preprints
             </h2>
@@ -177,11 +121,9 @@
             </ol>
         </section>
 
-        
-        
-        <section id="proceedings" class="scroll-mt-20">
+        <section id="proceedings">
             <h2 class="text-base font-bold uppercase tracking-wider text-slate-900 border-b border-slate-200 pb-2 mb-4">
-                Conference Proceedings
+                Conference
             </h2>
             <ol class="list-decimal pl-5 space-y-3 text-sm sm:text-base text-slate-700 leading-relaxed">
                 <li class="pl-1">
@@ -202,9 +144,6 @@
             </ol>
         </section>
 
-
-       
-        
         <footer class="border-t border-slate-200 pt-6 text-center text-xs text-slate-400">
             <p>Abu Omayed &bull; ResearchBuddy AI &bull; Chittagong, Bangladesh</p>
         </footer>
