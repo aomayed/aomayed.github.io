@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Abu Omayed</title>
 
+    <!-- Minimalist Geometric 'OM' Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f172a'/%3E%3Ccircle cx='21' cy='32' r='10' fill='none' stroke='%23ffffff' stroke-width='4.5'/%3E%3Cpath d='M35 42V22l8 11 8-11v20' fill='none' stroke='%23818cf8' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,12 +15,25 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <style>
-        body { font-family: 'Inter', system-ui, sans-serif; }
+        /* Modern NLP & Bangla Speech Emotion background:
+           Features LLM, BanglaBERT, Transformer, Attention, Speech Emotion, MFCC, Bangla NLP, NLP,
+           and Bangla words (বাংলা, ভাষা, আবেগ, বাক্য, শব্দ, কণ্ঠস্বর, প্রযুক্তি, মডেল, সংলাপ, অর্থ)
+           with delicate attention graphs, token tags, and acoustic waveform motifs */
+        body {
+            font-family: 'Inter', system-ui, sans-serif;
+            min-height: 100vh;
+            background-color: #f8fafc;
+            background-image:
+                radial-gradient(at 15% 15%, rgba(224, 231, 255, 0.55) 0px, transparent 52%),
+                radial-gradient(at 85% 85%, rgba(219, 234, 254, 0.50) 0px, transparent 52%),
+                url("data:image/svg+xml,%3Csvg width='420' height='420' viewBox='0 0 420 420' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%2394a3b8' stroke-opacity='0.20' stroke-width='1'%3E%3C!-- Syntactic dependency & sequence arcs --%3E%3Cpath d='M 48 64 Q 146 16 244 64' stroke-dasharray='3 3'/%3E%3Cpath d='M 150 326 Q 254 274 358 326' stroke-dasharray='3 3'/%3E%3C!-- Multi-head attention graph --%3E%3Cline x1='74' y1='174' x2='208' y2='210' stroke='%236366f1' stroke-opacity='0.16'/%3E%3Cline x1='74' y1='174' x2='336' y2='156' stroke='%236366f1' stroke-opacity='0.14'/%3E%3Cline x1='208' y1='210' x2='336' y2='156' stroke='%236366f1' stroke-opacity='0.16'/%3E%3Ccircle cx='74' cy='174' r='2.5' fill='%236366f1' fill-opacity='0.24' stroke='none'/%3E%3Ccircle cx='208' cy='210' r='2.5' fill='%236366f1' fill-opacity='0.24' stroke='none'/%3E%3Ccircle cx='336' cy='156' r='2.5' fill='%236366f1' fill-opacity='0.24' stroke='none'/%3E%3C!-- Acoustic speech waveform bars (MFCC / Speech Emotion) --%3E%3Cpath d='M 328 118 v 6 M 333 114 v 14 M 338 111 v 20 M 343 115 v 12 M 348 117 v 8 M 353 113 v 16 M 358 118 v 6' stroke='%236366f1' stroke-opacity='0.24' stroke-linecap='round'/%3E%3C!-- Subtle token frames --%3E%3Crect x='22' y='66' width='52' height='18' rx='4'/%3E%3Crect x='214' y='66' width='70' height='18' rx='4'/%3E%3Crect x='124' y='328' width='56' height='18' rx='4'/%3E%3Crect x='330' y='328' width='62' height='18' rx='4'/%3E%3C/g%3E%3Cg font-family='monospace' font-size='9.5' fill='%2364748b' fill-opacity='0.34'%3E%3Ctext x='28' y='78'%3E%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%3C/text%3E%3Ctext x='134' y='34' font-size='9.5' fill='%234f46e5' fill-opacity='0.34'%3ELLM%3C/text%3E%3Ctext x='220' y='78' fill='%234f46e5' fill-opacity='0.35'%3EBanglaBERT%3C/text%3E%3Ctext x='336' y='44' font-size='9.5'%3E%E0%A6%AD%E0%A6%BE%E0%A6%B7%E0%A6%BE%3C/text%3E%3Ctext x='26' y='136' font-size='9.5' fill='%234f46e5' fill-opacity='0.34'%3ESpeech Emotion%3C/text%3E%3Ctext x='172' y='138' font-size='9.5'%3E%E0%A6%86%E0%A6%AC%E0%A7%87%E0%A6%97%3C/text%3E%3Ctext x='332' y='104' font-size='9'%3EMFCC%3C/text%3E%3Ctext x='26' y='216' font-size='9.5'%3E%E0%A6%AC%E0%A6%BE%E0%A6%95%E0%A7%8D%E0%A6%AF%3C/text%3E%3Ctext x='114' y='234' font-size='9'%3ETransformer%3C/text%3E%3Ctext x='216' y='214' font-size='9' fill='%234f46e5' fill-opacity='0.34'%3EAttention%3C/text%3E%3Ctext x='334' y='224' font-size='9.5'%3E%E0%A6%95%E0%A6%A3%E0%A7%8D%E0%A6%A0%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%B0%3C/text%3E%3Ctext x='34' y='284' font-size='9.5' fill='%234f46e5' fill-opacity='0.34'%3EBangla NLP%3C/text%3E%3Ctext x='158' y='278' font-size='9.5'%3E%E0%A6%B6%E0%A6%AC%E0%A7%8D%E0%A6%A6%3C/text%3E%3Ctext x='264' y='274' font-size='9.5'%3E%E0%A6%B8%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%AA%3C/text%3E%3Ctext x='354' y='282' font-size='9'%3ENLP%3C/text%3E%3Ctext x='132' y='340'%3E%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF%3C/text%3E%3Ctext x='340' y='340'%3E%E0%A6%AE%E0%A6%A1%E0%A7%87%E0%A6%B2%3C/text%3E%3Ctext x='42' y='392' font-size='9.5'%3E%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A5%3C/text%3E%3Ctext x='184' y='394' font-size='8.5'%3E%5B0.24, -0.81, 0.93%5D%3C/text%3E%3C/g%3E%3C/svg%3E");
+            background-attachment: fixed;
+        }
     </style>
 </head>
-<body class="bg-slate-50 text-slate-800 antialiased">
+<body class="text-slate-800 antialiased px-4 sm:px-6">
 
-    <main class="max-w-4xl mx-auto my-6 sm:my-10 bg-white border border-slate-200 rounded-xl shadow-sm p-6 sm:p-10 space-y-9">
+    <main class="max-w-4xl mx-auto my-6 sm:my-10 bg-white/95 backdrop-blur-[2px] border border-slate-200/90 rounded-xl shadow-sm p-6 sm:p-10 space-y-9">
 
         <header class="border-b border-slate-200 pb-8">
             <div class="flex flex-col sm:flex-row items-center sm:items-start gap-6">
@@ -72,12 +88,10 @@
             <ul class="list-disc pl-5 space-y-3 text-sm sm:text-base text-slate-700 leading-relaxed">
                 <li class="pl-1">
                     A. Omayed, M. A. Iqbal and M. M. Bhuiyan, "A Multifaceted Approach to Bangla Speech Emotion Recognition Using Hybrid Feature Fusion and Dimensionality Reduction," <em>2025 28th International Conference on Computer and Information Technology (ICCIT)</em>, Cox's Bazar, Bangladesh, 2025, pp. 4753-4758, doi: 10.1109/ICCIT68739.2025.11491393
-                
+                </li>
                 <li class="pl-1">
                     A. Omayed, M. A. Iqbal and M. Alamgir Islam, "A Comparative Analysis of Hybrid Deep Learning Architectures for Detecting Schizophrenia from EEG Signals," <em>2025 IEEE 2nd International Conference on Computing, Applications and Systems (COMPAS)</em>, Kushtia, Bangladesh, 2025, pp. 1-6, doi: 10.1109/COMPAS67506.2025.11381878
-        
-        
-                
+                </li>
             </ul>
         </section>
 
@@ -88,14 +102,10 @@
             <ul class="list-disc pl-5 space-y-3 text-sm sm:text-base text-slate-700 leading-relaxed">
                 <li class="pl-1">
                     Muhammad Alamgir Islam, Abu Omayed, Hossain Showrawardi et al. Explainable AI for Small-Sample Macroeconomic Forecasting: A Structural Analysis of the Bangladeshi Economy, 10 November 2026, PREPRINT (Version 1) available at Research Square https://doi.org/10.21203/rs.3.rs-11679515/v1
-        
-        
-                
+                </li>
                 <li class="pl-1">
                     Abu Omayed A Multifaceted Dimensionality Reduction Pipeline for Bangla Speech Emotion Recognition, 12 May 2026, PREPRINT (Version 1) available at Research Square https://doi.org/10.21203/rs.3.rs-9643770/v1
-        
-        
-                
+                </li>
             </ul>
         </section>
 
